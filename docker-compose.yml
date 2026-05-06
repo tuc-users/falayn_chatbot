@@ -1,0 +1,25 @@
+services:
+  falayn-chatbot:
+    build: .
+    container_name: falayn-chatbot
+    ports:
+      - "8001:8001"          # Change left side if needed: 5173:8001 etc.
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    environment:
+      - USE_OLLAMA=true
+      - OLLAMA_BASE=http://host.docker.internal:11434   # Works on Docker Desktop (Win/Mac)
+      # - OLLAMA_BASE=http://172.17.0.1:11434           # Uncomment for Linux host
+      - OLLAMA_MODEL=hf.co/unsloth/gemma-3n-E2B-it-GGUF:Q5_K_XL
+      - CHAT_DEBUG=true
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}   
+      - DB_URL=postgresql://postgres:Teamupuser123@postgres-db:5432/resume_parser   # optional fallback
+    restart: unless-stopped
+    networks:
+      - resume-net
+networks:
+  resume-net:
+    external: true
+    # Remove depends_on — we don't manage Ollama
