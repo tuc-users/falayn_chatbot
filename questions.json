@@ -1,0 +1,80 @@
+[
+  {
+    "key": "expected_salary_currency",
+    "text": "Preferred salary currency",
+    "type": "enum",
+    "enum": ["AED","SAR","QAR","KWD","OMR","BHD","INR","USD","EUR"],
+    "target_columns": ["expected_salary_currency"]
+  },
+  {
+    "key": "expected_salary_range_monthly",
+    "text": "Expected monthly salary range",
+    "type": "range",
+    "min": 0,
+    "max": 200000,
+    "target_columns": ["expected_salary_min", "expected_salary_max"]
+  },
+  {
+    "key": "notice_period_days",
+    "text": "Notice period (days)",
+    "type": "number",
+    "min": 0,
+    "max": 180,
+    "target_columns": ["notice_period_days"],
+    "compulsory": true
+  },
+  {
+    "key": "preferred_locations",
+    "text": "Preferred locations",
+    "type": "text",
+    "target_columns": ["preferred_locations"],
+    "compulsory": true
+  },
+  {
+    "key": "work_authorization_ok",
+    "text": "Work authorization (GCC) yes/no",
+    "type": "enum",
+    "enum": ["yes","no"],
+    "target_columns": ["work_authorization_ok"],
+    "compulsory": true
+  },
+  {
+    "key": "relocation_ok",
+    "text": "Open to relocation within GCC (yes/no)",
+    "type": "enum",
+    "enum": ["yes","no"],
+    "target_columns": ["relocation_ok"],
+    "compulsory": true
+  },
+  {
+    "key": "languages",
+    "text": "Spoken languages (comma separated)",
+    "type": "text"
+  },
+  {
+    "key": "passport_available",
+    "text": "Passport available (yes/no)",
+    "type": "enum",
+    "enum": ["yes","no"],
+    "target_columns": ["passport_available"]
+  },
+  {
+    "key": "current_monthly_salary",
+    "text": "Current monthly salary",
+    "type": "text",
+    "target_columns": ["current_monthly_salary"]
+  },
+  {
+    "key": "nationality",
+    "text": "What is your nationality?",
+    "type": "text",
+    "target_columns": ["nationality"],
+    "compulsory": true
+  },
+  {
+    "key": "day_to_day_tasks",
+    "text": "Day-to-day tasks",
+    "type": "text",
+    "target_columns": ["day_to_day_tasks"]
+  }
+]
