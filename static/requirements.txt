@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+httpx>=0.27
+tenacity>=8.2
+#OPENROUTER_API_KEY = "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"
+#NEWOPENROUTER_API_KEY = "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"
